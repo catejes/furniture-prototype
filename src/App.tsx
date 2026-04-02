@@ -14,7 +14,7 @@ function App() {
         <p className="header">
           {' '}
           🚀 Vite + React + Typescript + Vitest 🤘 & <br />
-          Eslint 🔥+ Prettier for Wildcats
+          Eslint 🔥+ Prettier for Cate hehehe
         </p>
 
         <div className="body">
